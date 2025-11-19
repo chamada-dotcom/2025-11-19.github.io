@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI活用定着度調査・スキルテスト実施計画</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #f8fafc;
+            -webkit-print-color-adjust: exact;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        /* Timeline Connector */
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #e2e8f0;
+            transform: translateX(-50%);
+            z-index: 0;
+        }
+        @media print {
+            body { background-color: white; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="p-8 min-h-screen flex justify-center items-start">
+
+    <div class="max-w-5xl w-full bg-white p-8 rounded-2xl card-shadow border border-gray-100 relative">
+        
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <div class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full mb-2 tracking-wider">AI活用推進プロジェクト</div>
+            <h1 class="text-4xl font-black text-gray-900 mb-2">AI活用定着度調査・スキルテスト実施計画</h1>
+            <p class="text-gray-500">作成日: 2025年11月19日 (更新: 11月20日) / IT戦略室</p>
+        </div>
+
+        <!-- Timeline Section -->
+        <div class="relative mb-16">
+            <div class="timeline-line hidden md:block"></div>
+
+            <!-- 1. アンケート -->
+            <div class="flex flex-col md:flex-row items-center justify-between mb-12 relative z-10">
+                <div class="w-full md:w-5/12 bg-blue-50 p-6 rounded-xl border-l-8 border-blue-500 shadow-sm mb-4 md:mb-0">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-blue-900">全社定着度アンケート</h3>
+                        <span class="bg-white text-blue-600 text-xs font-bold px-2 py-1 rounded border border-blue-200">評価対象外</span>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3">現状の利用頻度と心理的ハードルを「正直」に把握する。</p>
+                    <ul class="text-sm text-gray-700 list-disc list-inside bg-white bg-opacity-50 p-3 rounded">
+                        <li>形式：記名式（指導用）</li>
+                        <li><strong>評価には一切影響しない</strong>ことを明言</li>
+                    </ul>
+                </div>
+                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold border-4 border-white shadow-lg z-10 my-2 md:my-0">
+                    <i class="fa-solid fa-clipboard-question"></i>
+                </div>
+                <div class="w-full md:w-5/12 text-center md:text-left pl-0 md:pl-8">
+                    <div class="inline-block bg-gray-800 text-white px-4 py-1 rounded-full font-bold text-sm mb-1">11/26 〜 11/29</div>
+                    <p class="text-sm text-gray-500 font-bold">直近のアクション</p>
+                </div>
+            </div>
+
+            <!-- 2. 第1回テスト -->
+            <div class="flex flex-col md:flex-row-reverse items-center justify-between mb-12 relative z-10">
+                <div class="w-full md:w-5/12 bg-red-50 p-6 rounded-xl border-r-8 border-red-500 shadow-sm mb-4 md:mb-0 text-right">
+                    <div class="flex justify-end items-start mb-2">
+                        <span class="bg-white text-red-600 text-xs font-bold px-2 py-1 rounded border border-red-200 mr-2">評価反映あり</span>
+                        <h3 class="text-xl font-bold text-red-900">第1回 スキルテスト</h3>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3">AIリテラシー Lv.1（基礎）の習得確認。</p>
+                    <ul class="text-sm text-gray-700 list-none bg-white bg-opacity-50 p-3 rounded text-right">
+                        <li>知識問題 + 実技課題</li>
+                        <li><i class="fa-solid fa-check text-red-500 mr-1"></i>メール作成</li>
+                        <li><i class="fa-solid fa-check text-red-500 mr-1"></i>議事録要約</li>
+                    </ul>
+                </div>
+                <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center text-white font-bold border-4 border-white shadow-lg z-10 my-2 md:my-0">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                </div>
+                <div class="w-full md:w-5/12 text-center md:text-right pr-0 md:pr-8">
+                    <div class="inline-block bg-gray-800 text-white px-4 py-1 rounded-full font-bold text-sm mb-1">12/15週 (予定)</div>
+                    <p class="text-sm text-gray-500 font-bold">基礎力の定点観測</p>
+                </div>
+            </div>
+
+            <!-- 3. 第2回テスト -->
+            <div class="flex flex-col md:flex-row items-center justify-between mb-12 relative z-10">
+                <div class="w-full md:w-5/12 bg-gray-50 p-6 rounded-xl border-l-8 border-gray-400 shadow-sm mb-4 md:mb-0 opacity-80">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">第2回 スキルテスト</h3>
+                        <span class="bg-white text-gray-600 text-xs font-bold px-2 py-1 rounded border border-gray-200">評価反映あり</span>
+                    </div>
+                    <p class="text-sm text-gray-600">Lv.1再試行 & Lv.2（業務適用）へのステップアップ確認。</p>
+                </div>
+                <div class="w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold border-4 border-white shadow-lg z-10 my-2 md:my-0">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <div class="w-full md:w-5/12 text-center md:text-left pl-0 md:pl-8">
+                    <div class="inline-block bg-gray-300 text-gray-700 px-4 py-1 rounded-full font-bold text-sm mb-1">2月中旬</div>
+                </div>
+            </div>
+
+            <!-- 4. 最終テスト -->
+            <div class="flex flex-col md:flex-row-reverse items-center justify-between relative z-10">
+                <div class="w-full md:w-5/12 bg-purple-50 p-6 rounded-xl border-r-8 border-purple-600 shadow-sm mb-4 md:mb-0 text-right">
+                    <div class="flex justify-end items-start mb-2">
+                        <span class="bg-purple-600 text-white text-xs font-bold px-2 py-1 rounded uppercase tracking-wide mr-2">重要</span>
+                        <h3 class="text-xl font-bold text-purple-900">第3回 スキルテスト (期末)</h3>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-3">42期（2025年度）の最終到達度判定。</p>
+                    <p class="font-bold text-purple-700 bg-white p-2 rounded border border-purple-200 inline-block">来期の等級・昇格要件に反映</p>
+                </div>
+                <div class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold border-4 border-white shadow-lg z-10 my-2 md:my-0">
+                    <i class="fa-solid fa-flag-checkered"></i>
+                </div>
+                <div class="w-full md:w-5/12 text-center md:text-right pr-0 md:pr-8">
+                    <div class="inline-block bg-gray-300 text-gray-700 px-4 py-1 rounded-full font-bold text-sm mb-1">4月</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Action Plan Area -->
+        <div class="bg-gray-900 text-white rounded-xl p-8 shadow-lg">
+            <div class="flex items-center mb-6 border-b border-gray-700 pb-4">
+                <i class="fa-solid fa-list-check text-2xl text-green-400 mr-4"></i>
+                <h2 class="text-2xl font-bold">直近のアクションプラン (To Do)</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- アンケート準備 -->
+                <div>
+                    <h3 class="text-green-400 font-bold mb-3 border-l-4 border-green-400 pl-3">① アンケート準備 (11/26開始目標)</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <input type="checkbox" class="w-5 h-5 text-green-500 rounded focus:ring-0 mr-3" disabled>
+                            <span class="text-gray-300">設問設計 (IT戦略室) <span class="text-xs text-gray-500 ml-2">11/20中</span></span>
+                        </li>
+                        <li class="flex items-center">
+                            <input type="checkbox" class="w-5 h-5 text-green-500 rounded focus:ring-0 mr-3" disabled>
+                            <span class="text-white font-bold">安藤取締役 確認・承認 <span class="text-xs text-green-300 ml-2">11/21</span></span>
+                        </li>
+                        <li class="flex items-center">
+                            <input type="checkbox" class="w-5 h-5 text-green-500 rounded focus:ring-0 mr-3" disabled>
+                            <span class="text-gray-300">フォーム作成・テスト <span class="text-xs text-gray-500 ml-2">11/25</span></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- テスト準備 -->
+                <div>
+                    <h3 class="text-red-400 font-bold mb-3 border-l-4 border-red-400 pl-3">② 第1回テスト準備 (12/15週目標)</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <input type="checkbox" class="w-5 h-5 text-red-500 rounded focus:ring-0 mr-3" disabled>
+                            <span class="text-gray-300">範囲と合格ライン策定 <span class="text-xs text-gray-500 ml-2">11/28</span></span>
+                        </li>
+                        <li class="flex items-center">
+                            <input type="checkbox" class="w-5 h-5 text-red-500 rounded focus:ring-0 mr-3" disabled>
+                            <span class="text-white font-bold">評価反映ロジック整理 <span class="text-xs text-red-300 ml-2">12/3 (次回IT戦略会議)</span></span>
+                        </li>
+                        <li class="flex items-center">
+                            <input type="checkbox" class="w-5 h-5 text-red-500 rounded focus:ring-0 mr-3" disabled>
+                            <span class="text-white font-bold">事前学習資料の再周知 <span class="text-xs text-red-300 ml-2">12/8</span></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
